@@ -1,1 +1,2 @@
 Day 2: GitHub 원격 저장소 연결 → push, pull
+0rkawk
